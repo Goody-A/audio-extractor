@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "Audio Extractor",
+    "version": "1.0",
+    "description": "Find audio sources on web pages",
+    "permissions": ["activeTab", "scripting", "downloads"],
+    "icons": {
+        "128": "icon.png"
+    },
+    "action": {
+        "default_popup": "popup.html"
+    }
+}
